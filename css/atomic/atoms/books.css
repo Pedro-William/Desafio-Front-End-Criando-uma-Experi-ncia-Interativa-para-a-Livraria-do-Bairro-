@@ -1,0 +1,102 @@
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--gap-cards);
+    flex-wrap: wrap;
+}
+/*biblioteca kaian*/
+.btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    padding: var(--spacing-sm) var(--spacing-md);
+    border: 2px solid var(--color-gray-300);
+    border-radius: var(--border-radius-sm);
+    font-size: var(--font-size-base);
+    cursor: pointer;
+    
+}
+.btn a {
+    text-decoration: none;
+}
+.btn:hover {
+    background-color: var(--color-button-hover);
+}
+      
+.btn__icon {
+    font-size: 1em;
+}
+
+.card {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    width: var(--width-card-base);
+    height: var(--height-card-base);
+    background-color: var(--color-white);
+    border-radius: var(--border-radius-sm);
+    box-shadow: var(--box-shadow-down);
+    transition: var(--transition-05s);
+    overflow: hidden;
+    padding: var(--padding-card);
+}
+.card:hover {
+    height: var(--height-card-500);
+}
+
+.card__img {
+    position: absolute;
+    width: var(--width-177);
+    height: var(--height-285);
+    border-radius: var(--border-radius-sm);
+    top: var(--top-20);
+    overflow: hidden;
+}
+.card__img__image{
+    position: absolute;
+    width: var(--width-100-percent);
+    height: var(--height-100-percent);
+    object-fit: cover;
+}
+/*biblioteca kaian*/
+.txt {
+    font-family: var(--font-family-base);
+  }
+
+.card__title {
+    position: absolute;
+    top: var(--top-300);
+    
+}
+/*biblioteca kaian*/
+.title--large {
+    font-size: var(--font-size-lg);
+    font-weight: bold;
+  }
+/*biblioteca kaian*/
+.txt--medium {
+    font-size: var(--font-size-md);
+}
+
+.card__author {
+    position: absolute;
+    top: var(--top-330);
+}
+
+.card__price {
+    position: absolute;
+    top: var(--top-360);
+}
+/*biblioteca kaian*/
+.price__tag {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.card__genre {
+    position: absolute;
+    top: var(--top-390);
+}

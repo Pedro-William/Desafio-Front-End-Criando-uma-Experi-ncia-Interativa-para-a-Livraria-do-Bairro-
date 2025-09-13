@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Livros</title>
+    <script src="./script.js" defer></script>
+</head>
+<body>
+    <h1>Cadastro de Livros - Painel de Administração</h1>
+
+    <!-- Formulário de cadastro de livro -->
+    <div class="bloco">
+        <div class="titulo">Cadastro de Novo Livro</div>
+        <form id="livroForm">
+            <input type="text" id="titulo" placeholder="Título do livro" required>
+            <input type="text" id="autor" placeholder="Autor do livro" required>
+            <input type="number" id="preco" placeholder="Preço do livro" required>
+            <input type="text" id="genero" placeholder="Gênero do livro" required>
+            <input type="url" id="imagem" placeholder="URL da imagem do livro" required>
+            <button type="submit">Cadastrar Livro</button>
+        </form>
+
+        <div class="lista" id="livroLista"></div>
+    </div>
+</body>
+</html>
